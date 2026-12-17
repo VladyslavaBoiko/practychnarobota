@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #2B0811;
+            color: #FBF6EE;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        header, .section-block, footer {
+            background-color: #4A0E1E;
+            border: 2px solid #F3E5D8;
+            border-radius: 8px;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            padding: 24px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .section-block {
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            text-align: center;
+            color: #FBF6EE;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .block-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 30px;
+        }
+
+        .info-wrapper {
+            width: 55%;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .credo-heading {
+            font-size: 1.05rem;
+            color: #F3E5D8;
+        }
+
+        .info-block {
+            height: fit-content;
+            border: 1.5px solid #F3E5D8;
+            border-radius: 6px;
+            padding: 20px;
+            background-color: #3A0A17;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            line-height: 1.6;
+        }
+
+        .text-card {
+            width: 58%;
+            border: 1.5px solid #F3E5D8;
+            border-radius: 6px;
+            padding: 22px;
+            background-color: #3A0A17;
+            line-height: 1.65;
+            font-size: 1rem;
+        }
+
+        .photo-area {
+            width: 42%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .photo-area img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            border: 1.5px solid #F3E5D8;
+        }
+
+        footer {
+            height: 55px;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            color: rgba(251, 246, 238, 0.55);
+        }
+
+        @media (max-width: 820px) {
+            .block-row {
+                flex-direction: column;
+            }
+
+            .info-wrapper, .text-card, .photo-area {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Портфоліо</h1>
+    </header>
+
+    <section class="section-block">
+        <div class="block-row">
+            <div class="info-wrapper">
+                <p class="credo-heading">моє життєве кредо</p>
+                <div class="info-block">
+                    <p>• <b>Ім'я:</b> Бойко Владислава</p>
+                    <p>• <b>Дата народження:</b> 03.08.2009</p>
+                    <p>• <b>Місце навчання:</b> Ніжинський ліцей ніжинської міської ради при НДУ ім М. Гоголя</p>
+                </div>
+            </div>
+            <div class="photo-area">
+                <img src="temp_image_69885132-8C9A-4EFD-8677-EFE8A746D71A.jpeg" alt="Моє фото">
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <h2 class="section-title">My world</h2>
+        <div class="block-row">
+            <div class="photo-area">
+                <img src="temp_image_69885132-8C9A-4EFD-8677-EFE8A746D71A.jpeg" alt="Фото My world">
+            </div>
+            <div class="text-card">
+                <p>Люблю мистецтво у різних його проявах: малювати, співати й слухати найрізноманітнішу музику, особливо живу. Колись я співала в хорі, і любов до співу та звучання залишилася зі мною — музика допомагає розслабитися або влучно підняти настрій, а сам процес малювання заспокоює й загострює увагу до деталей.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <h2 class="section-title">Travel</h2>
+        <div class="block-row">
+            <div class="text-card">
+                <p>Мені подобається відкривати нові куточки світу та знайомитися з життям різних народів не за книжками чи відео, а перебуваючи безпосередньо в іншій країні — відчувати місцевий ритм, куштувати нове, спостерігати за звичками й культурою зсередини. Водночас я дуже люблю подорожувати Україною: короткі поїздки чи довші мандрівки рідними містами й природою дарують особливі емоції та допомагають щоразу по-новому подивитися на знайомі місця.</p>
+            </div>
+            <div class="photo-area">
+                <img src="temp_image_69885132-8C9A-4EFD-8677-EFE8A746D71A.jpeg" alt="Фото Travel">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026
+    </footer>
+
+</body>
+</html>
